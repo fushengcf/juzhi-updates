@@ -1,4 +1,4 @@
-﻿# juzhi-updates
+# juzhi-updates
 
 多项目应用更新包仓库（**公开**，供 app 内自动更新匿名拉取，无需令牌）。
 
@@ -12,6 +12,8 @@
 
 - TV 端：juzhi_flutter_tv/（juzhi_tv_armv7.apk / juzhi_tv_arm64.apk）
 - APP 端：juzhi_flutter/（待接入）
+- Slint TV 端：juzhi_tv_slint/（juzhi_tv_slint_arm64.apk / juzhi_tv_slint_armv7.apk，ForgeCI 构建）
+- Slint APP 端：juzhi_slint/（juzhi_slint_arm64.apk，ForgeCI 构建，仅 arm64）
 
 ## 客户端拉取约定
 
